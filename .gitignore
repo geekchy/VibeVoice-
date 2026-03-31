@@ -1,0 +1,46 @@
+# Root repository hygiene
+.git/
+.gradio/
+logs/
+unified_voice_hub_runtime/
+pypi_pkg/
+__pycache__/
+*.py[cod]
+*.log
+
+# Large local archives
+*.zip
+
+# Local sample/reference audio that should not be published by default
+/123.m4a
+/temp_reference_ascii.m4a
+/南湖大道.m4a
+/vibevoice-0.0.1/demo/voices/*
+!/vibevoice-0.0.1/demo/voices/README.txt
+
+# Python environments and caches
+/VibeVoice_official/.venv/
+/VibeVoice_official/__pycache__/
+/VibeVoice_official/.pytest_cache/
+/VibeVoice_official/.mypy_cache/
+/vibevoice-0.0.1/__pycache__/
+/vibevoice-0.0.1/.pytest_cache/
+/vibevoice-0.0.1/.mypy_cache/
+/vibevoice-0.0.1/*.egg-info/
+/vibevoice-0.0.1/PKG-INFO
+
+# Downloaded models / generated outputs
+/VibeVoice_official/models/
+/VibeVoice_official/outputs/
+/VibeVoice_official/tools/ffmpeg-8.1-essentials_build/
+/VibeVoice_official/demo/voices/streaming_model/*.pt
+/VibeVoice_official/demo/asr_demo/*
+/VibeVoice_official/finetuning-asr/toy_dataset/*.mp3
+/vibevoice-0.0.1/models/
+/vibevoice-0.0.1/outputs/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
